@@ -1,0 +1,33 @@
+#box1{
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border: 1px solid black;
+    background: linear-gradient(to right, red 20%, yellow 30%, green 50%);
+}
+#box2{
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border: 1px solid black;
+    background: conic-gradient(red , yellow , green , blue , purple , brown);
+}
+#box3{
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border: 1px solid black;
+     background: repeating-linear-gradient(
+        45deg,
+        red,
+        yellow 10px,
+        blue 10px
+     );
+}
+#box4{
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border: 1px solid black;
+    background: radial-gradient(ellipse at center, red, green,blue);
+}

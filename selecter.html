@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    ul li:nth-of-type(even){
+        background-color: rebeccapurple;
+    }
+/*hover property ke use se ham jaha cursal ghumayenge baha par color hi colar dikhenga*/
+    ul li:hover{
+         background-color: red;
+
+    }
+
+    div p{
+         background-color: yellowgreen;
+    }
+/*focus property ke use se ham us color ko permanent kar sakte h*/
+    input:focus{
+         background-color: blue;
+    }
+    input:hover{
+        background-color: pink;
+    }
+    /*before ka use aage koi bhi word print karne ke liye hota h*/
+    h3::before{
+        content:"hello";
+        background-color: brown;
+    }
+    /*after ka use last me koi bhi word print karne ke liye hota h*/
+    h3::after{
+       /* content:"byy";*/
+      
+        content:"😁";   /* Emoji-> window+;*/
+        background-color: orange;
+    }
+    </style>
+
+</head>
+<body>
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
+    <div>
+        <p>hello</p>
+    </div>
+    <input type="text">
+    
+    <h3>hii</h3>
+</body>
+</html>

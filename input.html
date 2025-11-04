@@ -1,0 +1,57 @@
+<html lang="en">
+    <head> 
+        <title>Document</title>
+    </head>
+    <body>
+        <input type="name"> <!-- number,color , password,button ,time,cheakbox,email,file-->
+        <!--fieldset ka use outside bala box banane me karte h-->
+        <fieldset>
+            <!--legend ka use border par koi bhi massage likhne ke liye hota h-->
+            <legend>Form</legend>
+            <span>Name:</span>
+            <input type="text" placeholder="Enter your name">
+            <br/>
+            <br/>
+            <span>Number:</span>
+            <input type="Number" placeholder="Enter your Number">
+            <br/>
+            <br/>
+            <span>email:</span>
+            <input type="Email" placeholder="Enter your email">
+            <br/>
+            <br/>
+            <span>Date:</span>
+            <input type="Date">
+            <br/> <!--br ka use line break karne ke liye karte h-->
+            <br/>
+            <span>male:</span>
+            <input type="radio" name="male">
+            <span>Female:</span>
+            <input type="radio" name="male">
+            <br/>
+            <br/>
+            <span>Address:</span>
+            <!--textarea ka use maximum text ke liye-->
+            <textarea name="Address" id="Address"></textarea>
+            <br/>
+            <br/>
+            <span>city:</span>
+          <select>
+            <option> delhi</option>
+            <option> mumbai</option>
+            <option> kolkata</option>
+            <option> USA</option>
+          </select>
+          <br/>
+          <br/>
+          <span>upload file:</span>
+          <input type="file">
+          <br/>
+          <br/>
+          <!--label ka use bhi span ke jaise hi hota h par isme agar aap name par click karoge to box par color dikhne lagta h-->
+          <label for="name">Name:</label>
+          <input id="name" type="text" placeholder="Enter your name">
+
+        </fieldset>
+    </body>
+</html>

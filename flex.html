@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            border: 2px solid red;
+            height: 40vw;
+            width: 80vw;
+            margin:50px auto;
+            display: flex;
+            /*flex ka use karke row vise color la sakte h*/
+           /* flex-direction: column;*/
+           /* flex-direction: column-reverse; */
+            /* flex-direction: row; */
+           /* flex-direction: row-reverse; */
+              /* justify-content: baseline; */
+              /* justify-content: center;*/
+              /* justify-content: end; */
+              /* justify-content: space-around; */
+              /* justify-content: space-between; */
+              /* justify-content: space-evenly; */
+              /* flex-wrap: wrap; */
+              /*center me lane ke liye(0,0)
+              /* align-items: center;
+              justify-content: center; */
+        }    
+        #parent div{
+            height: 100px;
+            width: 100px;
+
+        }
+        #one{
+            background-color: blue;
+            /* flex: basis 50px; */
+            /* flex-shrink: 2;  /*shrink hoga jis par lagaoge bahi
+         */
+         flex-grow: 1;
+        }
+        #two{
+            background-color:pink;
+            flex-grow: 2;
+        }
+         #three{
+            background-color:green;
+            flex-grow: 3;
+        }
+    
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="one"></div>
+        <div id="two"></div>
+        <div id="three"></div>
+    </div>
+</body>
+</html>

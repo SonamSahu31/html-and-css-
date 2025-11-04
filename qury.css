@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navbar{
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 10px;
+    margin-left: 10px;
+}
+a{
+    text-decoration: none;
+}
+p{ 
+    position: relative;
+    top: 5px;
+    font-size: 20px;
+   color: orange;
+}
+/*#nav_mag{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+
+}*/
+
+button{
+    background-color: orange;
+    color: white;
+   
+} 
+ @media screen and (max-width:300px){
+    navbar{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+   /* #nav_mag{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }*/
+    
+ }

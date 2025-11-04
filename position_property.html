@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       div{
+
+            height: 100px;
+            width: 100px;
+            display:inline-block;
+        }
+        div:nth-of-type(1){
+            background-color: red;
+        }
+        div:nth-of-type(2){
+            background-color: blue;
+           /* static -> position change nhi hogi*/
+           /* position:static;*/ 
+            
+            position:relative;
+            top:50px;            
+
+          /* Absulate -> apne parent ki position se move karta h. */
+            position:absolute;
+            top:5px;
+            left:50px;
+        }
+         div:nth-of-type(3){
+            background-color: green;
+        } 
+        
+    </style>
+</head>
+<body>
+    <div></div>
+    <div></div>
+    <div></div>
+</body>
+</html>

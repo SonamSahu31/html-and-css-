@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navbar{
+    height: 40px;
+    width: 100%;
+    position: absolute;
+    top: 10px;
+    background-color: black;
+    margin-left: 20px;
+}
+#ct{
+    color: orange;
+    position: relative;
+    top: 5px;
+    font-size: 20px;
+    font-style: oblique;
+}
+a{ 
+    height: 25px;
+    color: white;
+    text-decoration: none;
+    margin-right: 250px;
+}
+#ct{
+    color: orange;
+    font-size: 25px;
+}
+button{
+    background-color: orange;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 5px;
+    font-style: oblique;
+} 
+body{
+    height: 1000px;
+    width: 1500px;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    border: 2px solid black;
+    display: grid;
+    margin-left: 15px;
+    gap: 1rem;
+    grid-template-rows: repeat(6,1fr);
+    grid-template-columns: repeat(6,1fr);
+    overflow: hidden;
+
+
+
+}
+.item{
+    background-color: beige;
+    border: 2px solid black;
+
+}
+.item span{
+    position: absolute;
+    align-items: center;
+    top: -50;
+    left:0;
+    width:100%;
+    padding: 12px;
+}
+.container :hover{
+    transform: scale(1.5);
+    overflow: hidden;
+
+    
+}
+.one{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    background-image: url(doaremon.webp);
+    background-size: cover;
+}
+.two{
+    grid-column-start: 4;
+    grid-column-end: 7;
+    grid-row-start: 1;
+    grid-row-end: 4;
+    background-image: url(shin.webp);
+    background-size: cover;
+    
+}
+.three{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 3;
+    grid-row-end: 7;
+     background-image: url(shin.webp);
+    background-size: cover;
+    
+    
+}
+.four{
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 4;
+     background-image: url(cartoon.webp);
+    background-size: cover;
+    
+    
+}
+.five{
+    grid-column-start: 2;
+    grid-column-end: 6;
+    grid-row-start: 4;
+    grid-row-end: 7;
+     background-image: url(doaremon.webp);
+    background-size: cover;
+    
+    
+}
+.six{
+    grid-column-start: 6;
+    grid-column-end: 7;
+    grid-row-start: 4;
+    grid-row-end: 7;
+     background-image: url(doaremon.webp);
+    background-size: cover;
+    
+     
+}

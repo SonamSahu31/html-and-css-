@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            border: 2px solid red;
+            height: 400px;
+            width: 700px;
+
+        }
+        
+        .one{
+            height: 100px;
+            width: 100px;
+            transition: 3s;
+            color: white; 
+            display: flex;
+            justify-content: center; 
+            align-items: center;        
+            
+        }
+         #parent:hover .one{
+            margin-left: 601px;
+            
+            border-radius: 50%;
+            /* transform rotate ke throw sare box ko rotate karate h */
+            transform: rotate(150deg);
+        }
+         #one{
+            background-color: black;
+            transition-timing-function:ease-in ;
+
+         }
+         #two{
+            background-color:palevioletred;
+            transition-timing-function: ease-out;
+         }
+         #three{
+            background-color: blue;
+            transition-timing-function: ease-in-out;
+         }
+         #four{
+            background-color: green;
+            transition-timing-function: ease;
+         }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="one" class="one"> Satyam</div>
+        <div id="two" class="one">sonam</div>
+        <div id="three" class="one">sunidhi</div>
+        <div id="four" class="one">anu</div>
+    </div>
+    
+</body>
+</html>
